@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Endless Wayfarer</title>
+  <meta name="description" content="An endless idle adventure for people who have to wait for things.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <main id="mapWrap">
+      <canvas id="map"></canvas>
+      <div id="mapBtns">
+        <button id="btnAuto" class="btn"></button>
+        <button id="btnTown" class="btn ghost" title="Travel to the nearest known town">🏰 Nearest town</button>
+        <span class="spacer"></span>
+        <button id="btnCenter" class="btn ghost" title="Follow hero">🎯</button>
+        <button id="btnZoomOut" class="btn ghost" title="Zoom out">−</button>
+        <button id="btnZoomIn" class="btn ghost" title="Zoom in">+</button>
+      </div>
+      <div id="fightPanel" hidden></div>
+      <div id="tooltip" hidden></div>
+      <div id="toasts"></div>
+      <div id="catchup" hidden></div>
+    </main>
+    <aside id="side">
+      <section id="heroCard"></section>
+      <nav id="tabs"></nav>
+      <section id="tabBody"></section>
+    </aside>
+  </div>
+  <div id="modal" hidden><div id="modalBox"></div></div>
+  <noscript>This game needs JavaScript. Sorry, adventurer.</noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
